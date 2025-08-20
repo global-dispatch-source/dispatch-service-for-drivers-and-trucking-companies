@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body{
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+}
+
+.container{
+  width: 90%;
+  margin: auto;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  display: none !important;
+}
+/* Custom Scrollbar */
+.thin-scrollbar::-webkit-scrollbar {
+  width: 3px;
+}
+
+.thin-scrollbar::-webkit-scrollbar-thumb {
+  background-color: #b3b1b1;
+  border-radius: 3px;
+}
+
+.thin-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Hide the up/down arrows in some older versions of IE/Edge/Windows */
+.thin-scrollbar::-webkit-scrollbar-button {
+  display: none;
+}
